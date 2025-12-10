@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ErrorX Bot - Documentation</title>
+    <meta name="description" content="ErrorX Discord Bot - Complete command documentation and feature guide. A powerful multi-purpose Discord bot with music, moderation, tickets, giveaways, and more.">
+    <meta property="og:title" content="ErrorX Bot Documentation">
+    <meta property="og:description" content="Complete documentation for ErrorX Discord Bot - Music, Moderation, Tickets, Giveaways & More">
+    <meta property="og:image" content="background.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="background.jpg" alt="ErrorX" class="logo-img">
+                <span class="logo-text">Error<span class="highlight">X</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#commands">Commands</a>
+            </div>
+            <a href="#commands" class="nav-cta">Explore Commands</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-bolt"></i>
+                <span>Powerful Discord Bot</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Error</span><span class="gold-text">X</span>
+                <span class="subtitle">Documentation</span>
+            </h1>
+            <p class="hero-description">
+                Your ultimate Discord companion with Music, Moderation, Tickets, Giveaways, and much more. 
+                Explore all commands and features below.
+            </p>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="Search commands, categories, or features..." autocomplete="off">
+                    <div class="search-shortcuts">
+                        <kbd>Ctrl</kbd><kbd>K</kbd>
+                    </div>
+                </div>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+
+            <div class="hero-stats">
+                <a href="#commands" class="stat">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Commands</span>
+                </a>
+                <a href="#commands" class="stat">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Categories</span>
+                </a>
+                <div class="stat">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Uptime</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="section-header">
+            <h2><i class="fas fa-star"></i> Key Features</h2>
+            <p>Everything you need in one powerful bot</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon music-icon"><i class="fas fa-music"></i></div>
+                <h3>Music System</h3>
+                <p>High-quality music playback with filters, playlists, Spotify integration, and lyrics support</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon mod-icon"><i class="fas fa-shield-halved"></i></div>
+                <h3>Moderation</h3>
+                <p>Complete moderation toolkit with ban, kick, mute, warn, purge, and channel management</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon ticket-icon"><i class="fas fa-ticket"></i></div>
+                <h3>Ticket System</h3>
+                <p>Professional ticket management with panels, transcripts, reviews, and multi-category support</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon giveaway-icon"><i class="fas fa-gift"></i></div>
+                <h3>Giveaways</h3>
+                <p>Host engaging giveaways with pause, resume, reroll, and edit features</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon utility-icon"><i class="fas fa-wrench"></i></div>
+                <h3>Utilities</h3>
+                <p>Essential utilities including user info, server info, avatars, and timers</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon fun-icon"><i class="fas fa-gamepad"></i></div>
+                <h3>Fun & Games</h3>
+                <p>Entertainment commands with truth/dare, memes, and interactive games</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section id="commands" class="commands-section">
+        <div class="section-header">
+            <h2><i class="fas fa-terminal"></i> All Commands</h2>
+            <p>Click on any category to explore commands</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="category-filter">
+            <button class="filter-btn active" data-category="all">
+                <i class="fas fa-grid"></i> All
+            </button>
+            <button class="filter-btn" data-category="music">
+                <i class="fas fa-music"></i> Music
+            </button>
+            <button class="filter-btn" data-category="filters">
+                <i class="fas fa-sliders"></i> Filters
+            </button>
+            <button class="filter-btn" data-category="playlists">
+                <i class="fas fa-list-music"></i> Playlists
+            </button>
+            <button class="filter-btn" data-category="moderation">
+                <i class="fas fa-gavel"></i> Moderation
+            </button>
+            <button class="filter-btn" data-category="ticket">
+                <i class="fas fa-ticket"></i> Tickets
+            </button>
+            <button class="filter-btn" data-category="giveaway">
+                <i class="fas fa-gift"></i> Giveaways
+            </button>
+            <button class="filter-btn" data-category="utility">
+                <i class="fas fa-wrench"></i> Utility
+            </button>
+            <button class="filter-btn" data-category="info">
+                <i class="fas fa-info-circle"></i> Info
+            </button>
+            <button class="filter-btn" data-category="fun">
+                <i class="fas fa-gamepad"></i> Fun
+            </button>
+            <button class="filter-btn" data-category="invites">
+                <i class="fas fa-envelope"></i> Invites
+            </button>
+            <button class="filter-btn" data-category="voice">
+                <i class="fas fa-microphone"></i> Voice
+            </button>
+        </div>
+
+        <!-- Commands Grid -->
+        <div class="commands-grid" id="commandsGrid">
+            
+            <!-- MUSIC COMMANDS -->
+            <div class="command-category" data-category="music">
+                <div class="category-header">
+                    <div class="category-icon music-gradient"><i class="fas fa-music"></i></div>
+                    <div class="category-info">
+                        <h3>Music Commands</h3>
+                        <span class="command-count">20+ commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>play</code> <span class="alias">p</span></div>
+                        <p class="command-desc">Play music from YouTube, Spotify, SoundCloud, or any URL</p>
+                        <div class="command-usage">Usage: <code>play &lt;song name or URL&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>skip</code> <span class="alias">s, next</span></div>
+                        <p class="command-desc">Skip the current track or multiple tracks</p>
+                        <div class="command-usage">Usage: <code>skip [number]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>stop</code></div>
+                        <p class="command-desc">Stop playback, clear queue, and disconnect from voice channel</p>
+                        <div class="command-usage">Usage: <code>stop</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>pause</code> <span class="alias">pa</span></div>
+                        <p class="command-desc">Pause the currently playing track</p>
+                        <div class="command-usage">Usage: <code>pause</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>resume</code> <span class="alias">unpause</span></div>
+                        <p class="command-desc">Resume paused playback</p>
+                        <div class="command-usage">Usage: <code>resume</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>seek</code></div>
+                        <p class="command-desc">Seek to a specific time in the current track</p>
+                        <div class="command-usage">Usage: <code>seek &lt;time&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>forward</code> <span class="alias">fw</span></div>
+                        <p class="command-desc">Forward the track by specified duration</p>
+                        <div class="command-usage">Usage: <code>forward &lt;seconds&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>rewind</code> <span class="alias">rw</span></div>
+                        <p class="command-desc">Rewind the track by specified duration</p>
+                        <div class="command-usage">Usage: <code>rewind &lt;seconds&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>previous</code> <span class="alias">prev, back</span></div>
+                        <p class="command-desc">Play the previous track from history</p>
+                        <div class="command-usage">Usage: <code>previous</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>replay</code></div>
+                        <p class="command-desc">Replay the current track from the beginning</p>
+                        <div class="command-usage">Usage: <code>replay</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>loop</code> <span class="alias">repeat</span></div>
+                        <p class="command-desc">Toggle loop modes: off, track, or queue</p>
+                        <div class="command-usage">Usage: <code>loop [off/track/queue]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>shuffle</code> <span class="alias">sh, mix</span></div>
+                        <p class="command-desc">Shuffle the queue randomly</p>
+                        <div class="command-usage">Usage: <code>shuffle</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>queue</code> <span class="alias">q</span></div>
+                        <p class="command-desc">Display the current music queue</p>
+                        <div class="command-usage">Usage: <code>queue [page]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>clear</code> <span class="alias">cq</span></div>
+                        <p class="command-desc">Clear the entire music queue</p>
+                        <div class="command-usage">Usage: <code>clear</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>remove</code> <span class="alias">rm</span></div>
+                        <p class="command-desc">Remove a track from the queue by position</p>
+                        <div class="command-usage">Usage: <code>remove &lt;position&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>move</code></div>
+                        <p class="command-desc">Move a track to a different position in queue</p>
+                        <div class="command-usage">Usage: <code>move &lt;from&gt; &lt;to&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>bump</code> <span class="alias">top, priority</span></div>
+                        <p class="command-desc">Move a track to the top of the queue</p>
+                        <div class="command-usage">Usage: <code>bump &lt;position&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>np</code> <span class="alias">nowplaying</span></div>
+                        <p class="command-desc">Display the currently playing song with visual card</p>
+                        <div class="command-usage">Usage: <code>np</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>lyrics</code> <span class="alias">ly, l</span></div>
+                        <p class="command-desc">Fetch synchronized lyrics for the current track</p>
+                        <div class="command-usage">Usage: <code>lyrics [song name]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>volume</code> <span class="alias">vol, v</span></div>
+                        <p class="command-desc">Adjust the playback volume</p>
+                        <div class="command-usage">Usage: <code>volume &lt;1-150&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>autoplay</code> <span class="alias">ap, auto</span></div>
+                        <p class="command-desc">Toggle autoplay to automatically queue similar songs</p>
+                        <div class="command-usage">Usage: <code>autoplay</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>history</code></div>
+                        <p class="command-desc">View recently played tracks</p>
+                        <div class="command-usage">Usage: <code>history</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>search</code></div>
+                        <p class="command-desc">Search for a song and select from results</p>
+                        <div class="command-usage">Usage: <code>search &lt;query&gt;</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FILTER COMMANDS -->
+            <div class="command-category" data-category="filters">
+                <div class="category-header">
+                    <div class="category-icon filter-gradient"><i class="fas fa-sliders"></i></div>
+                    <div class="category-info">
+                        <h3>Audio Filters</h3>
+                        <span class="command-count">20+ filters</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>bassboost</code></div>
+                        <p class="command-desc">Apply bass boost effect to the audio</p>
+                        <div class="command-usage">Usage: <code>bassboost</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>superbass</code></div>
+                        <p class="command-desc">Apply super heavy bass boost</p>
+                        <div class="command-usage">Usage: <code>superbass</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>deepbass</code></div>
+                        <p class="command-desc">Apply deep bass frequencies</p>
+                        <div class="command-usage">Usage: <code>deepbass</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>nightcore</code></div>
+                        <p class="command-desc">Speed up and pitch shift for nightcore effect</p>
+                        <div class="command-usage">Usage: <code>nightcore</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vaporwave</code></div>
+                        <p class="command-desc">Slow down for vaporwave aesthetic</p>
+                        <div class="command-usage">Usage: <code>vaporwave</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gaming</code></div>
+                        <p class="command-desc">Optimized audio for gaming sessions</p>
+                        <div class="command-usage">Usage: <code>gaming</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>pop</code></div>
+                        <p class="command-desc">EQ preset for pop music</p>
+                        <div class="command-usage">Usage: <code>pop</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>rock</code></div>
+                        <p class="command-desc">EQ preset for rock music</p>
+                        <div class="command-usage">Usage: <code>rock</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>electronic</code></div>
+                        <p class="command-desc">EQ preset for electronic/EDM music</p>
+                        <div class="command-usage">Usage: <code>electronic</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>jazz</code></div>
+                        <p class="command-desc">EQ preset for jazz music</p>
+                        <div class="command-usage">Usage: <code>jazz</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>classical</code></div>
+                        <p class="command-desc">EQ preset for classical music</p>
+                        <div class="command-usage">Usage: <code>classical</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>hiphop</code></div>
+                        <p class="command-desc">EQ preset for hip-hop music</p>
+                        <div class="command-usage">Usage: <code>hiphop</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>reggae</code></div>
+                        <p class="command-desc">EQ preset for reggae music</p>
+                        <div class="command-usage">Usage: <code>reggae</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>treble</code></div>
+                        <p class="command-desc">Boost high frequencies</p>
+                        <div class="command-usage">Usage: <code>treble</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>bright</code></div>
+                        <p class="command-desc">Brighten the audio</p>
+                        <div class="command-usage">Usage: <code>bright</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vocals</code></div>
+                        <p class="command-desc">Enhance vocal frequencies</p>
+                        <div class="command-usage">Usage: <code>vocals</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>boost</code></div>
+                        <p class="command-desc">General audio boost</p>
+                        <div class="command-usage">Usage: <code>boost</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>soft</code></div>
+                        <p class="command-desc">Soften the audio</p>
+                        <div class="command-usage">Usage: <code>soft</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>warm</code></div>
+                        <p class="command-desc">Add warmth to the audio</p>
+                        <div class="command-usage">Usage: <code>warm</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>reset</code></div>
+                        <p class="command-desc">Reset all audio filters to default</p>
+                        <div class="command-usage">Usage: <code>reset</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PLAYLIST COMMANDS -->
+            <div class="command-category" data-category="playlists">
+                <div class="category-header">
+                    <div class="category-icon playlist-gradient"><i class="fas fa-list"></i></div>
+                    <div class="category-info">
+                        <h3>Playlist Commands</h3>
+                        <span class="command-count">10+ commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>create-playlist</code> <span class="alias">create-pl, new-playlist</span></div>
+                        <p class="command-desc">Create a new custom playlist</p>
+                        <div class="command-usage">Usage: <code>create-playlist &lt;name&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>add2pl</code> <span class="alias">add-to-playlist, a2pl</span></div>
+                        <p class="command-desc">Add current track or queue to a playlist</p>
+                        <div class="command-usage">Usage: <code>add2pl &lt;playlist name&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>load-playlist</code> <span class="alias">load-pl, lpl</span></div>
+                        <p class="command-desc">Load a playlist or specific tracks from it</p>
+                        <div class="command-usage">Usage: <code>load-playlist &lt;name&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>my-playlists</code> <span class="alias">playlists, pls</span></div>
+                        <p class="command-desc">View all your custom playlists</p>
+                        <div class="command-usage">Usage: <code>my-playlists</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>playlist-info</code> <span class="alias">pl-info, p-info</span></div>
+                        <p class="command-desc">View detailed info about a playlist</p>
+                        <div class="command-usage">Usage: <code>playlist-info &lt;name&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>remove-track</code> <span class="alias">rm-track, pl-remove</span></div>
+                        <p class="command-desc">Remove tracks from a playlist</p>
+                        <div class="command-usage">Usage: <code>remove-track &lt;playlist&gt; &lt;position&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>delete-playlist</code> <span class="alias">delete-pl, del-playlist</span></div>
+                        <p class="command-desc">Delete a custom playlist</p>
+                        <div class="command-usage">Usage: <code>delete-playlist &lt;name&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>link-spotify</code></div>
+                        <p class="command-desc">Link your Spotify account</p>
+                        <div class="command-usage">Usage: <code>link-spotify</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unlink-spotify</code></div>
+                        <p class="command-desc">Unlink your Spotify account</p>
+                        <div class="command-usage">Usage: <code>unlink-spotify</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>spotify-playlists</code></div>
+                        <p class="command-desc">View your linked Spotify playlists</p>
+                        <div class="command-usage">Usage: <code>spotify-playlists</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODERATION COMMANDS -->
+            <div class="command-category" data-category="moderation">
+                <div class="category-header">
+                    <div class="category-icon mod-gradient"><i class="fas fa-gavel"></i></div>
+                    <div class="category-info">
+                        <h3>Moderation Commands</h3>
+                        <span class="command-count">25+ commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>ban</code> <span class="alias">b</span></div>
+                        <p class="command-desc">Ban a user from the server</p>
+                        <div class="command-usage">Usage: <code>ban &lt;user&gt; [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unban</code></div>
+                        <p class="command-desc">Unban a user by ID</p>
+                        <div class="command-usage">Usage: <code>unban &lt;user ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>hackban</code></div>
+                        <p class="command-desc">Ban a user by ID even if not in server</p>
+                        <div class="command-usage">Usage: <code>hackban &lt;user ID&gt; [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unbanall</code></div>
+                        <p class="command-desc">Unban all banned users</p>
+                        <div class="command-usage">Usage: <code>unbanall</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>kick</code> <span class="alias">k</span></div>
+                        <p class="command-desc">Kick a user from the server</p>
+                        <div class="command-usage">Usage: <code>kick &lt;user&gt; [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>mute</code></div>
+                        <p class="command-desc">Timeout a user for specified duration</p>
+                        <div class="command-usage">Usage: <code>mute &lt;user&gt; &lt;duration&gt; [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unmute</code></div>
+                        <p class="command-desc">Remove timeout from a user</p>
+                        <div class="command-usage">Usage: <code>unmute &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>muteinfo</code></div>
+                        <p class="command-desc">View mute history of a user</p>
+                        <div class="command-usage">Usage: <code>muteinfo &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>mutereset</code></div>
+                        <p class="command-desc">Reset mute history of a user</p>
+                        <div class="command-usage">Usage: <code>mutereset &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>warn</code></div>
+                        <p class="command-desc">Warn a user</p>
+                        <div class="command-usage">Usage: <code>warn &lt;user&gt; [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>warninfo</code></div>
+                        <p class="command-desc">View warning history of a user</p>
+                        <div class="command-usage">Usage: <code>warninfo &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>warnreset</code></div>
+                        <p class="command-desc">Reset warning history of a user</p>
+                        <div class="command-usage">Usage: <code>warnreset &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>purge</code> <span class="alias">clear, prune</span></div>
+                        <p class="command-desc">Delete a number of messages from channel</p>
+                        <div class="command-usage">Usage: <code>purge &lt;amount&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>purgebots</code></div>
+                        <p class="command-desc">Delete messages from bots only</p>
+                        <div class="command-usage">Usage: <code>purgebots &lt;amount&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>lock</code></div>
+                        <p class="command-desc">Lock the current channel</p>
+                        <div class="command-usage">Usage: <code>lock [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unlock</code></div>
+                        <p class="command-desc">Unlock a locked channel</p>
+                        <div class="command-usage">Usage: <code>unlock</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>lockall</code></div>
+                        <p class="command-desc">Lock all channels in the server</p>
+                        <div class="command-usage">Usage: <code>lockall [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unlockall</code></div>
+                        <p class="command-desc">Unlock all locked channels</p>
+                        <div class="command-usage">Usage: <code>unlockall</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>hide</code></div>
+                        <p class="command-desc">Hide a channel from everyone</p>
+                        <div class="command-usage">Usage: <code>hide</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unhide</code></div>
+                        <p class="command-desc">Unhide a hidden channel</p>
+                        <div class="command-usage">Usage: <code>unhide</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>unhideall</code></div>
+                        <p class="command-desc">Unhide all hidden channels</p>
+                        <div class="command-usage">Usage: <code>unhideall</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>nuke</code></div>
+                        <p class="command-desc">Delete and recreate a channel</p>
+                        <div class="command-usage">Usage: <code>nuke</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>steal</code></div>
+                        <p class="command-desc">Steal an emoji and add to server</p>
+                        <div class="command-usage">Usage: <code>steal &lt;emoji&gt; [name]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>stealsticker</code></div>
+                        <p class="command-desc">Steal a sticker from a message</p>
+                        <div class="command-usage">Usage: <code>stealsticker</code> (reply to message)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TICKET COMMANDS -->
+            <div class="command-category" data-category="ticket">
+                <div class="category-header">
+                    <div class="category-icon ticket-gradient"><i class="fas fa-ticket"></i></div>
+                    <div class="category-info">
+                        <h3>Ticket Commands</h3>
+                        <span class="command-count">12 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>panelsetup</code></div>
+                        <p class="command-desc">Create a new ticket panel with customizable options</p>
+                        <div class="command-usage">Usage: <code>panelsetup</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>panelsend</code></div>
+                        <p class="command-desc">Send an existing ticket panel to a channel</p>
+                        <div class="command-usage">Usage: <code>panelsend &lt;panel ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>ticket</code> <span class="alias">tickets, ticketinfo</span></div>
+                        <p class="command-desc">View ticket system info and statistics</p>
+                        <div class="command-usage">Usage: <code>ticket</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>claim</code></div>
+                        <p class="command-desc">Claim the current ticket as staff</p>
+                        <div class="command-usage">Usage: <code>claim</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>close</code></div>
+                        <p class="command-desc">Close the current ticket</p>
+                        <div class="command-usage">Usage: <code>close [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>rename</code></div>
+                        <p class="command-desc">Rename the current ticket channel</p>
+                        <div class="command-usage">Usage: <code>rename &lt;new name&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>add</code></div>
+                        <p class="command-desc">Add a user to the current ticket</p>
+                        <div class="command-usage">Usage: <code>add &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>remove</code></div>
+                        <p class="command-desc">Remove a user from the current ticket</p>
+                        <div class="command-usage">Usage: <code>remove &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>transcript</code></div>
+                        <p class="command-desc">Generate a transcript of the ticket</p>
+                        <div class="command-usage">Usage: <code>transcript</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>reviewsetup</code></div>
+                        <p class="command-desc">Set up a channel for ticket reviews</p>
+                        <div class="command-usage">Usage: <code>reviewsetup</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>delete</code></div>
+                        <p class="command-desc">Force delete a ticket channel</p>
+                        <div class="command-usage">Usage: <code>delete</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIVEAWAY COMMANDS -->
+            <div class="command-category" data-category="giveaway">
+                <div class="category-header">
+                    <div class="category-icon giveaway-gradient"><i class="fas fa-gift"></i></div>
+                    <div class="category-info">
+                        <h3>Giveaway Commands</h3>
+                        <span class="command-count">8 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>gstart</code> <span class="alias">giveawaystart</span></div>
+                        <p class="command-desc">Start a new giveaway</p>
+                        <div class="command-usage">Usage: <code>gstart &lt;duration&gt; &lt;winners&gt; &lt;prize&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gend</code> <span class="alias">giveawayend</span></div>
+                        <p class="command-desc">End an active giveaway immediately</p>
+                        <div class="command-usage">Usage: <code>gend &lt;message ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gpause</code></div>
+                        <p class="command-desc">Pause an active giveaway</p>
+                        <div class="command-usage">Usage: <code>gpause &lt;message ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gresume</code></div>
+                        <p class="command-desc">Resume a paused giveaway</p>
+                        <div class="command-usage">Usage: <code>gresume &lt;message ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gedit</code></div>
+                        <p class="command-desc">Edit an active giveaway</p>
+                        <div class="command-usage">Usage: <code>gedit &lt;message ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>greroll</code></div>
+                        <p class="command-desc">Reroll winners for an ended giveaway</p>
+                        <div class="command-usage">Usage: <code>greroll &lt;message ID&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gban</code></div>
+                        <p class="command-desc">Ban a user from giveaways</p>
+                        <div class="command-usage">Usage: <code>gban &lt;user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>gunban</code></div>
+                        <p class="command-desc">Unban a user from giveaways</p>
+                        <div class="command-usage">Usage: <code>gunban &lt;user&gt;</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UTILITY COMMANDS -->
+            <div class="command-category" data-category="utility">
+                <div class="category-header">
+                    <div class="category-icon utility-gradient"><i class="fas fa-wrench"></i></div>
+                    <div class="category-info">
+                        <h3>Utility Commands</h3>
+                        <span class="command-count">15+ commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>serverinfo</code> <span class="alias">si, guildinfo</span></div>
+                        <p class="command-desc">Display detailed server information</p>
+                        <div class="command-usage">Usage: <code>serverinfo</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>userinfo</code> <span class="alias">ui, whois</span></div>
+                        <p class="command-desc">Display detailed user information</p>
+                        <div class="command-usage">Usage: <code>userinfo [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>avatar</code> <span class="alias">av, pfp</span></div>
+                        <p class="command-desc">Display a user's avatar</p>
+                        <div class="command-usage">Usage: <code>avatar [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>servericon</code></div>
+                        <p class="command-desc">Display the server's icon</p>
+                        <div class="command-usage">Usage: <code>servericon</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>serverbanner</code></div>
+                        <p class="command-desc">Display the server's banner</p>
+                        <div class="command-usage">Usage: <code>serverbanner</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>roleinfo</code></div>
+                        <p class="command-desc">Display information about a role</p>
+                        <div class="command-usage">Usage: <code>roleinfo &lt;@role&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>snipe</code></div>
+                        <p class="command-desc">View the last deleted message</p>
+                        <div class="command-usage">Usage: <code>snipe</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>nick</code></div>
+                        <p class="command-desc">Change a user's nickname</p>
+                        <div class="command-usage">Usage: <code>nick &lt;user&gt; &lt;new nick&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>afk</code></div>
+                        <p class="command-desc">Set your AFK status</p>
+                        <div class="command-usage">Usage: <code>afk [reason]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>timer</code></div>
+                        <p class="command-desc">Set a timer reminder</p>
+                        <div class="command-usage">Usage: <code>timer &lt;duration&gt; &lt;message&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>remind</code></div>
+                        <p class="command-desc">Set a reminder</p>
+                        <div class="command-usage">Usage: <code>remind &lt;duration&gt; &lt;message&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>remindinfo</code></div>
+                        <p class="command-desc">View your active reminders</p>
+                        <div class="command-usage">Usage: <code>remindinfo</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>remindreset</code></div>
+                        <p class="command-desc">Delete all your reminders</p>
+                        <div class="command-usage">Usage: <code>remindreset</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>prefix</code></div>
+                        <p class="command-desc">View or change the bot prefix</p>
+                        <div class="command-usage">Usage: <code>prefix [new prefix]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>autoresponder</code></div>
+                        <p class="command-desc">Set up automatic responses</p>
+                        <div class="command-usage">Usage: <code>autoresponder</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>autoreact</code></div>
+                        <p class="command-desc">Set up automatic reactions</p>
+                        <div class="command-usage">Usage: <code>autoreact</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>embed</code></div>
+                        <p class="command-desc">Create a custom embed message</p>
+                        <div class="command-usage">Usage: <code>embed</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INFO COMMANDS -->
+            <div class="command-category" data-category="info">
+                <div class="category-header">
+                    <div class="category-icon info-gradient"><i class="fas fa-info-circle"></i></div>
+                    <div class="category-info">
+                        <h3>Info Commands</h3>
+                        <span class="command-count">12 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>help</code> <span class="alias">h, commands</span></div>
+                        <p class="command-desc">Shows all available commands</p>
+                        <div class="command-usage">Usage: <code>help [command]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>botinfo</code> <span class="alias">bot, info, about</span></div>
+                        <p class="command-desc">Shows detailed bot information</p>
+                        <div class="command-usage">Usage: <code>botinfo</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>ping</code> <span class="alias">latency, ms</span></div>
+                        <p class="command-desc">Check bot latency and response time</p>
+                        <div class="command-usage">Usage: <code>ping</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>invite</code> <span class="alias">inv, add</span></div>
+                        <p class="command-desc">Get the bot invite link</p>
+                        <div class="command-usage">Usage: <code>invite</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>support</code> <span class="alias">discord, server</span></div>
+                        <p class="command-desc">Get the support server link</p>
+                        <div class="command-usage">Usage: <code>support</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>teaminfo</code> <span class="alias">dev, team</span></div>
+                        <p class="command-desc">View the development team</p>
+                        <div class="command-usage">Usage: <code>teaminfo</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>tos</code> <span class="alias">terms, rules</span></div>
+                        <p class="command-desc">View Terms of Service</p>
+                        <div class="command-usage">Usage: <code>tos</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>privacy-policy</code> <span class="alias">privacy, pp</span></div>
+                        <p class="command-desc">View Privacy Policy</p>
+                        <div class="command-usage">Usage: <code>privacy-policy</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>suggest</code> <span class="alias">suggestion, feature</span></div>
+                        <p class="command-desc">Suggest a feature for the bot</p>
+                        <div class="command-usage">Usage: <code>suggest &lt;your suggestion&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>report</code> <span class="alias">bug, issue</span></div>
+                        <p class="command-desc">Report a bug or issue</p>
+                        <div class="command-usage">Usage: <code>report &lt;description&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>feedback</code></div>
+                        <p class="command-desc">Send feedback about the bot</p>
+                        <div class="command-usage">Usage: <code>feedback &lt;your feedback&gt;</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FUN COMMANDS -->
+            <div class="command-category" data-category="fun">
+                <div class="category-header">
+                    <div class="category-icon fun-gradient"><i class="fas fa-gamepad"></i></div>
+                    <div class="category-info">
+                        <h3>Fun Commands</h3>
+                        <span class="command-count">12 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>meme</code></div>
+                        <p class="command-desc">Get a random meme</p>
+                        <div class="command-usage">Usage: <code>meme</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>truth</code></div>
+                        <p class="command-desc">Get a truth question</p>
+                        <div class="command-usage">Usage: <code>truth</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>dare</code></div>
+                        <p class="command-desc">Get a dare challenge</p>
+                        <div class="command-usage">Usage: <code>dare</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>pickup</code></div>
+                        <p class="command-desc">Get a random pickup line</p>
+                        <div class="command-usage">Usage: <code>pickup</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>howgay</code></div>
+                        <p class="command-desc">Calculate how gay someone is (for fun)</p>
+                        <div class="command-usage">Usage: <code>howgay [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>howdumb</code></div>
+                        <p class="command-desc">Calculate how dumb someone is (for fun)</p>
+                        <div class="command-usage">Usage: <code>howdumb [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>simprate</code></div>
+                        <p class="command-desc">Calculate simp rate (for fun)</p>
+                        <div class="command-usage">Usage: <code>simprate [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>kill</code></div>
+                        <p class="command-desc">Kill someone (virtually)</p>
+                        <div class="command-usage">Usage: <code>kill &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>lick</code></div>
+                        <p class="command-desc">Lick someone</p>
+                        <div class="command-usage">Usage: <code>lick &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>hack</code></div>
+                        <p class="command-desc">Fake hack someone (for fun)</p>
+                        <div class="command-usage">Usage: <code>hack &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>nitro</code></div>
+                        <p class="command-desc">Generate a fake nitro gift</p>
+                        <div class="command-usage">Usage: <code>nitro</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>texttoemoji</code></div>
+                        <p class="command-desc">Convert text to emoji letters</p>
+                        <div class="command-usage">Usage: <code>texttoemoji &lt;text&gt;</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INVITE COMMANDS -->
+            <div class="command-category" data-category="invites">
+                <div class="category-header">
+                    <div class="category-icon invite-gradient"><i class="fas fa-envelope"></i></div>
+                    <div class="category-info">
+                        <h3>Invite Tracker</h3>
+                        <span class="command-count">9 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>invitetracker</code></div>
+                        <p class="command-desc">Enable/disable invite tracking</p>
+                        <div class="command-usage">Usage: <code>invitetracker [on/off]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>invites</code></div>
+                        <p class="command-desc">View your invite statistics</p>
+                        <div class="command-usage">Usage: <code>invites [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>invitecodes</code></div>
+                        <p class="command-desc">View all your invite codes</p>
+                        <div class="command-usage">Usage: <code>invitecodes [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>inviter</code></div>
+                        <p class="command-desc">See who invited a user</p>
+                        <div class="command-usage">Usage: <code>inviter [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>inviterank</code></div>
+                        <p class="command-desc">View invite leaderboard</p>
+                        <div class="command-usage">Usage: <code>inviterank</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>inviteranks</code></div>
+                        <p class="command-desc">Manage invite rank roles</p>
+                        <div class="command-usage">Usage: <code>inviteranks</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>addinvites</code></div>
+                        <p class="command-desc">Add invites to a user</p>
+                        <div class="command-usage">Usage: <code>addinvites &lt;@user&gt; &lt;amount&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>resetinvites</code></div>
+                        <p class="command-desc">Reset a user's invites</p>
+                        <div class="command-usage">Usage: <code>resetinvites [@user]</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>invitesimport</code></div>
+                        <p class="command-desc">Import existing invites</p>
+                        <div class="command-usage">Usage: <code>invitesimport</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VOICE COMMANDS -->
+            <div class="command-category" data-category="voice">
+                <div class="category-header">
+                    <div class="category-icon voice-gradient"><i class="fas fa-microphone"></i></div>
+                    <div class="category-info">
+                        <h3>Voice Commands</h3>
+                        <span class="command-count">10 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>vclist</code></div>
+                        <p class="command-desc">List all users in a voice channel</p>
+                        <div class="command-usage">Usage: <code>vclist</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vckick</code></div>
+                        <p class="command-desc">Kick a user from voice channel</p>
+                        <div class="command-usage">Usage: <code>vckick &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vckickall</code></div>
+                        <p class="command-desc">Kick all users from voice channel</p>
+                        <div class="command-usage">Usage: <code>vckickall</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcmute</code></div>
+                        <p class="command-desc">Server mute a user in voice</p>
+                        <div class="command-usage">Usage: <code>vcmute &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcunmute</code></div>
+                        <p class="command-desc">Server unmute a user in voice</p>
+                        <div class="command-usage">Usage: <code>vcunmute &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcmuteall</code></div>
+                        <p class="command-desc">Server mute all users in voice</p>
+                        <div class="command-usage">Usage: <code>vcmuteall</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcunmuteall</code></div>
+                        <p class="command-desc">Server unmute all users in voice</p>
+                        <div class="command-usage">Usage: <code>vcunmuteall</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcdeafen</code></div>
+                        <p class="command-desc">Server deafen a user in voice</p>
+                        <div class="command-usage">Usage: <code>vcdeafen &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcundeafen</code></div>
+                        <p class="command-desc">Server undeafen a user in voice</p>
+                        <div class="command-usage">Usage: <code>vcundeafen &lt;@user&gt;</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>vcmoveall</code></div>
+                        <p class="command-desc">Move all users to another voice channel</p>
+                        <div class="command-usage">Usage: <code>vcmoveall &lt;#channel&gt;</code></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PFPS COMMANDS -->
+            <div class="command-category" data-category="utility">
+                <div class="category-header">
+                    <div class="category-icon pfp-gradient"><i class="fas fa-image"></i></div>
+                    <div class="category-info">
+                        <h3>Profile Pictures</h3>
+                        <span class="command-count">5 commands</span>
+                    </div>
+                </div>
+                <div class="commands-list">
+                    <div class="command-item">
+                        <div class="command-name"><code>animes</code></div>
+                        <p class="command-desc">Get random anime profile pictures</p>
+                        <div class="command-usage">Usage: <code>animes</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>girls</code></div>
+                        <p class="command-desc">Get random girl profile pictures</p>
+                        <div class="command-usage">Usage: <code>girls</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>boys</code></div>
+                        <p class="command-desc">Get random boy profile pictures</p>
+                        <div class="command-usage">Usage: <code>boys</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>couples</code></div>
+                        <p class="command-desc">Get matching couple profile pictures</p>
+                        <div class="command-usage">Usage: <code>couples</code></div>
+                    </div>
+                    <div class="command-item">
+                        <div class="command-name"><code>banners</code></div>
+                        <p class="command-desc">Get random profile banners</p>
+                        <div class="command-usage">Usage: <code>banners</code></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="background.jpg" alt="ErrorX" class="footer-logo">
+                <span class="footer-name">Error<span class="highlight">X</span></span>
+                <p>The ultimate Discord bot experience</p>
+            </div>
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#commands">Commands</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ErrorX Bot. All rights reserved.</p>
+                <p class="made-with">Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> by ErrorX Development for Discord Communities</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
